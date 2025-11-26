@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Encuesta – Percepciones y Creencias Alimentarias sobre Epilepsia</title>
+
+<!-- Estilo Institucional -->
+<style>
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        background-color: #f5f5f5;
+        color: #333;
+    }
+
+    header {
+        background-color: #003366;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        border-bottom: 5px solid #990000;
+    }
+
+    h1 {
+        font-size: 22px;
+        margin: 0;
+        font-weight: 600;
+    }
+
+    h2 {
+        font-size: 18px;
+        margin-bottom: 10px;
+        font-weight: 600;
+        color: #003366;
+    }
+
+    .container {
+        width: 92%;
+        max-width: 850px;
+        background: white;
+        margin: 25px auto;
+        padding: 25px 35px;
+        border-radius: 8px;
+        box-shadow: 0 0 8px rgba(0,0,0,0.15);
+    }
+
+    label {
+        font-weight: 600;
+        margin-top: 15px;
+        display: block;
+    }
+
+    .question {
+        margin-bottom: 18px;
+    }
+
+    textarea, select, input[type="text"], input[type="number"] {
+        width: 100%;
+        padding: 10px;
+        margin-top: 6px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .checkbox-group {
+        padding-left: 15px;
+    }
+
+    .checkbox-group label {
+        font-weight: normal;
+        display: block;
+        margin-bottom: 4px;
+    }
+
+    button {
+        background-color: #003366;
+        border: none;
+        padding: 12px 22px;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 20px;
+        font-size: 15px;
+    }
+
+    button:hover {
+        background-color: #001f4d;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 30px;
+        padding: 20px;
+        font-size: 12px;
+        color: #777;
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>ENCUESTA – INSTITUTO NACIONAL DE CIENCIAS NEUROLÓGICAS</h1>
+    <h1>Percepciones y Creencias Alimentarias Relacionadas a la Epilepsia</h1>
+</header>
+
+<div class="container">
+
+    <h2>Datos generales</h2>
+
+    <div class="question">
+        <label>Ciclo académico (I – XIV):</label>
+        <input type="number" min="1" max="14" placeholder="Ingrese el ciclo">
+    </div>
+
+    <div class="question">
+        <label>Edad:</label>
+        <input type="number" min="15" max="80" placeholder="Ingrese su edad">
+    </div>
+
+    <div class="question">
+        <label>Sexo:</label>
+        <select>
+            <option value="">Seleccione</option>
+            <option>Femenino</option>
+            <option>Masculino</option>
+            <option>Prefiero no decirlo</option>
+        </select>
+    </div>
+
+    <hr>
+
+    <h2>Sección 1: Conocimientos y percepciones</h2>
+
+    <div class="question">
+        <label>1. ¿Considera que ciertos alimentos pueden desencadenar convulsiones en pacientes con epilepsia?</label>
+        <select>
+            <option value="">Seleccione</option>
+            <option>Sí</option>
+            <option>No</option>
+            <option>No estoy seguro(a)</option>
+        </select>
+    </div>
+
+    <div class="question">
+        <label>2. ¿Algún docente o servicio de salud le ha hablado sobre alimentos que los pacientes con epilepsia deben evitar?</label>
+        <select>
+            <option value="">Seleccione</option>
+            <option>Sí</option>
+            <option>No</option>
+        </select>
+    </div>
+
+    <hr>
+
+    <h2>Sección 2: Lista completa de alimentos asociados a creencias</h2>
+    <p>Seleccione los alimentos que usted ha escuchado que **no deberían consumir los pacientes con epilepsia** (según creencias populares o percepciones):</p>
+
+    <div class="checkbox-group">
+
+        <!-- Lista completa solicitada por el usuario -->
+        <label><input type="checkbox"> Guaba</label>
+        <label><input type="checkbox"> Palta</label>
+        <label><input type="checkbox"> Melón</label>
+        <label><input type="checkbox"> Durazno</label>
+        <label><input type="checkbox"> Tuna</label>
+        <label><input type="checkbox"> Guanábana</label>
+
+        <label><input type="checkbox"> Queso</label>
+        <label><input type="checkbox"> Hot dog</label>
+
+        <label><input type="checkbox"> Pato</label>
+        <label><input type="checkbox"> Pavo</label>
+        <label><input type="checkbox"> Pavita</label>
+
+        <label><input type="checkbox"> Lisa</label>
+        <label><input type="checkbox"> Caballa</label>
+
+        <label><input type="checkbox"> Comida de ayer</label>
+
+        <label><input type="checkbox"> Café</label>
+
+        <label><input type="checkbox"> Gaseosa negra</label>
+        <label><input type="checkbox"> Gaseosa de color</label>
+
+        <label><input type="checkbox"> Cerveza</label>
+        <label><input type="checkbox"> Chicha (morada o de jora)</label>
+        <label><input type="checkbox"> Clarito</label>
+        <label><input type="checkbox"> Vino</label>
+
+        <label><input type="checkbox"> Hielo o bebidas heladas</label>
+
+        <label><input type="checkbox"> Estrés, amanecidas, cólera (factores no alimentarios pero mencionados)</label>
+
+        <label><input type="checkbox"> No he escuchado ninguna restricción</label>
+    </div>
+
+    <hr>
+
+    <h2>Sección 3: Opiniones</h2>
+
+    <div class="question">
+        <label>3. Según su experiencia o formación, ¿cree que estas restricciones tienen evidencia científica?</label>
+        <select>
+            <option value="">Seleccione</option>
+            <option>Sí</option>
+            <option>No</option>
+            <option>Algunas sí y otras no</option>
+            <option>No lo sé</option>
+        </select>
+    </div>
+
+    <div class="question">
+        <label>4. Explique brevemente su respuesta:</label>
+        <textarea rows="4" placeholder="Escriba su opinión"></textarea>
+    </div>
+
+    <div class="question">
+        <label>5. ¿Desea agregar otra creencia o alimento no mencionado?</label>
+        <textarea rows="3"></textarea>
+    </div>
+
+    <button>Enviar encuesta</button>
+</div>
+
+<footer>
+    Instituto Nacional de Ciencias Neurológicas – Lima, Perú<br>
+    Encuesta para fines académicos y de investigación.
+</footer>
+
+</body>
+</html>
